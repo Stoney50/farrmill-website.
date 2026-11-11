@@ -8,3 +8,7 @@ wrangler.jsonc
 .gitignore
 .assetsignore
 .wrangler/
+assets/img/why-farrmill-tech.webp
+assets/img/why-farrmill-tech.jpg
+.claude/
+.DS_Store

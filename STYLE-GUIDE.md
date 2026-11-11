@@ -238,12 +238,19 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 - `.accordion` is the FAQ. Its plus icon rotates into an × and turns green when open.
 - `.prose` is for legal and long-form pages: max 760px, with underlined green-ink links.
 - `.legal-notice` is a tinted callout box.
+- `.promise` is the "Our promise" callout under the 3-step plan (white card, green left border, shield icon box, `.promise-note` for "Standard treatment only.").
+- `.split--text` is a `.split` with no media: copy on one side and a `.check-list` (or a `.card` holding one) on the other. Use it wherever a photo has been removed so there is no empty gap. It stacks at 920px like `.split`.
+- `.check-list--alert` is the stakes list ("What happens if you leave it"), with an exclamation tick and body-size text.
+- `.stats-pair` keeps a two-item `.stats-band` grid (`.grid.cols-2`) centred and narrow.
+- `.hero-grid--single` is the homepage hero with copy only (no side panel). `.hero-sub` is the line under the `h1` ("Your home, back in your control.").
+- `.fine-print` is a small dim line (for example the IPM note). `.chips--center` centres a chip row.
 
 ### Forms
 - `.form-card` is white, with a 26px radius and the high shadow.
 - Inputs are at least **52px** tall, with a 1.5px `--line-strong` border, a 12px radius and a `--surface-2` fill.
 - Focus state: green border, white fill and a 4px green halo.
 - Labels are Space Grotesk 600 at 0.92rem. Required fields are marked with a green `.req` asterisk.
+- The booking form has no preferred date or time fields; we reply with the earliest available time. `.form-urgent` holds the "Urgent? Call or text 0411 240 281." line and `.form-note` the commercial site-visit hint. Links to `/contact?type=commercial#book` preselect the Commercial option and retitle the form "Book a site visit" (in `main.js`).
 - Errors use `.field.has-error`, which gives a red border, a pale red fill and a `.error-msg` shown below the field.
 - `.form-row` is a two-column row that stacks at 560px.
 - Anti-spam: `.hp-field` is the honeypot and is positioned off-screen. Don't remove it.
@@ -251,7 +258,8 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 ### Navigation
 - Desktop: text links with an underline that grows from the left on hover. The current page has `aria-current="page"` and shows in green.
 - 1024px or less: a hamburger toggle opens a white drop-down panel with full-width rows.
-- 720px or less: the sticky `.mobile-callbar` at the bottom of the screen holds **Call** and **Book** buttons.
+- 720px or less: the sticky `.mobile-callbar` at the bottom of the screen holds **Call** and **Book a visit** buttons (**Book a site visit** on `/for-businesses`).
+- Primary nav order: Home, Services, For businesses, Termites, About, Contact, then the **Book a visit** button.
 
 ---
 
@@ -269,11 +277,11 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 ## 9. Imagery
 
 - Use real or realistic photography of Farrmill's own work, ute and technicians. Warm, golden, natural light is preferred. Never show a tool or device Farrmill does not use (the green-laser handheld photo was retired for this reason).
-- Current images in `assets/img/` are `ute-hero-golden`, `ute-about-daylight`, `termite-soil`, `general-pest-interior` and `commercial-exterior`. (`why-farrmill-tech` is retired and excluded from the published site.)
+- Current images in `assets/img/` are `ute-hero-golden`, `ute-about-daylight`, `termite-soil`, `general-pest-interior` and `commercial-exterior`. (`why-farrmill-tech.webp` and `.jpg` are retired: no page uses them and both are listed in `.assetsignore`, so they are not published. Sections that used it are now text-only.)
 - Provide **WebP** with a JPG fallback where possible.
 - Photos sit in a `.media-frame` (26px radius, 5:4 ratio, `object-fit: cover`).
 - Text over a photo always needs a dark scrim, which keeps it readable.
-- The bespoke dark SVG tiles (radar, shield, map, 1993 seal) are **placeholders** until real or AI-generated photos replace them. See `Website Imagery - AI Prompts (Draft).md`.
+- The bespoke dark SVG map tile on the homepage is a **placeholder** until a real photo replaces it. (The licence shield tile on the About page was removed in Nov 2026: licences are not used as proof.)
 
 ---
 
@@ -341,5 +349,7 @@ Use these exactly as written.
 - Vanilla HTML, CSS and JS with no framework. All styles live in one stylesheet, `assets/css/styles.css`. Bump the `?v=` query string on the `<link>` when you change it.
 - **Internal links and canonicals are extensionless** (`/services`, not `services.html`). Cloudflare serves clean URLs, and `_redirects` handles the legacy `.html` and old Webflow paths.
 - Suburb pages follow the pattern `pest-control-<suburb>.html`. Each needs distinct local content, not a copy of another suburb's page.
+- `for-businesses.html` (`/for-businesses`) is the commercial page. Commercial buttons say "Book a site visit" and link to `/contact?type=commercial#book`.
+- The stylesheet and `main.js` are currently at `?v=22`.
 - Avoid inline `style=""` in new markup. Add a class or a token instead.
 - Any new component must be built from tokens so it works on both light backgrounds and `.band-dark`.

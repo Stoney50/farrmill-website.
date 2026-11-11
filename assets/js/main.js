@@ -154,6 +154,18 @@
       var successBox = doc.querySelector("[data-form-success]");
       var errorBanner = doc.querySelector("[data-form-error]");
 
+      // "Book a site visit" links arrive as /contact?type=commercial#book:
+      // preselect the Commercial service and retitle the form.
+      try {
+        if (/(^|[?&])type=commercial(&|$)/.test(window.location.search)) {
+          var serviceSelect = form.querySelector("#service");
+          var commercialOpt = serviceSelect && serviceSelect.querySelector("[data-commercial]");
+          if (commercialOpt) serviceSelect.value = commercialOpt.value;
+          var formTitle = doc.querySelector("[data-form-title]");
+          if (formTitle) formTitle.textContent = "Book a site visit";
+        }
+      } catch (err) { /* non-essential */ }
+
       /* ---- Anti-spam plumbing ----
          Layered, defence-in-depth signals. These stop the overwhelming majority
          of automated junk before it reaches a human. They must ALSO be re-checked
@@ -263,13 +275,10 @@
           from_name: (form.querySelector('[name="from_name"]') || {}).value || "Farrmill website",
           botcheck: "" // Web3Forms' own honeypot: always blank for real users
         };
-        ["first_name", "last_name", "phone", "email", "suburb", "service", "date", "time", "message"].forEach(function (name) {
+        ["first_name", "last_name", "phone", "email", "suburb", "service", "message"].forEach(function (name) {
           var el = form.querySelector('[name="' + name + '"]');
           if (el) payload[name] = el.value;
         });
-        // Date inputs always submit YYYY-MM-DD; send it as DD/MM/YYYY for the email.
-        var ymd = /^(\d{4})-(\d{2})-(\d{2})$/.exec(payload.date || "");
-        if (ymd) payload.date = ymd[3] + "/" + ymd[2] + "/" + ymd[1];
 
         fetch("https://api.web3forms.com/submit", {
           method: "POST",
