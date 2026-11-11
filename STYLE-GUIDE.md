@@ -153,7 +153,7 @@ A small uppercase label above section headings: Space Grotesk, 0.77rem, weight 6
 - At **960px or less**, 3 and 4 columns drop to 2.
 - At **640px or less**, everything is a single column.
 
-`.split` is a two-column text and media layout. It stacks at 920px or less. Add `.split--reverse` to put the media on the right.
+`.split` is a two-column text and media layout. It stacks at 920px or less. Add `.split--reverse` to put the media on the right. A stacked `.split--reverse` shows its photo first; add `.split--media-last` to drop the photo below the text on phones (920px or less) when the section above also ends with a photo, so two photos never sit back to back. Desktop is unaffected.
 
 ### Section rhythm
 Sections alternate between plain `--bg`, `.surface-alt` (off-white with top and bottom borders), and occasional `.band-dark`. Never place two dark bands next to each other.
@@ -350,6 +350,6 @@ Use these exactly as written.
 - **Internal links and canonicals are extensionless** (`/services`, not `services.html`). Cloudflare serves clean URLs, and `_redirects` handles the legacy `.html` and old Webflow paths.
 - Suburb pages follow the pattern `pest-control-<suburb>.html`. Each needs distinct local content, not a copy of another suburb's page.
 - `for-businesses.html` (`/for-businesses`) is the commercial page. Commercial buttons say "Book a site visit" and link to `/contact?type=commercial#book`.
-- The stylesheet and `main.js` are currently at `?v=22`.
+- The stylesheet and `main.js` are currently at `?v=23` (stylesheet) and `?v=22` (`main.js`).
 - Avoid inline `style=""` in new markup. Add a class or a token instead.
 - Any new component must be built from tokens so it works on both light backgrounds and `.band-dark`.

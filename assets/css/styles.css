@@ -574,3 +574,7 @@ img.media-illustration { width: 100%; height: 100%; object-fit: cover; }
   .nav .btn { margin-left: .4rem; }
   .header-cta .header-phone span { display: none; }
 }
+
+/* Reversed split whose photo should drop below its text on phones, so it
+   doesn't sit straight under the previous section's photo. Desktop unchanged. */
+@media (max-width: 920px) { .split--reverse.split--media-last .split-media { order: 2; } }
