@@ -2,6 +2,7 @@
 
 **Design system:** "Grove" v3 (light-forward)
 **Source of truth:** [`assets/css/styles.css`](assets/css/styles.css). If this guide and the CSS disagree, the CSS wins. Update this file when you change it.
+**Priority:** for wording, facts and calls to action, the Farrmill StoryBrand BrandScripts (Residential and Commercial) win over this guide. This guide covers how the site looks and is built. Updated to match the BrandScripts on 11 Nov 2026.
 
 ---
 
@@ -193,7 +194,7 @@ All buttons are pills, at least **54px** tall, in Space Grotesk 600. On hover th
 
 | Class | Look | Use |
 |---|---|---|
-| `.btn` | Solid green with white text | Primary action: "Book an inspection" |
+| `.btn` | Solid green with white text | Primary action: "Book a visit" ("Book a site visit" on commercial pages) |
 | `.btn--glass` | Transparent with an outline | Secondary action: "Call 0411 240 281", "More about us" |
 | `.btn--lg` | 60px tall | Hero and CTA bands |
 | `.btn--block` | Full width | Forms, mobile |
@@ -201,7 +202,7 @@ All buttons are pills, at least **54px** tall, in Space Grotesk 600. On hover th
 A standard CTA pair is a primary **Book** button next to a ghost **Call** button.
 
 ```html
-<a class="btn btn--lg" href="/contact#book">Book an inspection</a>
+<a class="btn btn--lg" href="/contact#book">Book a visit</a>
 <a class="btn btn--glass btn--lg" href="tel:+61411240281">Call 0411 240 281</a>
 ```
 
@@ -219,7 +220,7 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 
 ### Badges and chips
 - `.kicker` is the section eyebrow (see Typography).
-- `.badge-pill` is a small tinted pill for labels such as "Since 1993".
+- `.badge-pill` is a small tinted pill for short labels such as "Locally owned". Not for "Since 1993" or licence numbers.
 - `.chip` is an outlined pill, used for the suburb lists.
 - `.panel-badge` is a green-on-dark pill inside `.glass-panel`.
 
@@ -267,8 +268,8 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 
 ## 9. Imagery
 
-- Use real or realistic photography of Farrmill's own work, ute and technicians. Warm, golden, natural light is preferred.
-- Current images in `assets/img/` are `ute-hero-golden`, `ute-about-daylight`, `why-farrmill-tech`, `termite-soil`, `general-pest-interior` and `commercial-exterior`.
+- Use real or realistic photography of Farrmill's own work, ute and technicians. Warm, golden, natural light is preferred. Never show a tool or device Farrmill does not use (the green-laser handheld photo was retired for this reason).
+- Current images in `assets/img/` are `ute-hero-golden`, `ute-about-daylight`, `termite-soil`, `general-pest-interior` and `commercial-exterior`. (`why-farrmill-tech` is retired and excluded from the published site.)
 - Provide **WebP** with a JPG fallback where possible.
 - Photos sit in a `.media-frame` (26px radius, 5:4 ratio, `object-fit: cover`).
 - Text over a photo always needs a dark scrim, which keeps it readable.
@@ -303,19 +304,22 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 **Tone:** a local tradesman giving straight answers. Plain, confident and honest, with no hard sell and no jargon.
 
 - Write in **Australian English**: colour, organise, metres, "ute".
-- Use the StoryBrand structure: the customer's problem, then Farrmill as the guide, then the simple 3-step plan (*Book → Get a straight answer → Stay protected*), then the stakes ("Termite damage is often invisible until it's expensive").
-- Hero line: **"Termites & pests don't wait. Neither do we."**
+- Voice is **"we"**, never "I". Use the StoryBrand structure from the BrandScripts: the customer's problem, then Farrmill as the guide (empathy, then competence), then the 3-step plan (exact wording is in the homepage copy and the Residential BrandScript; do not reword it here), then the stakes and the success.
+- Controlling idea: **"Pests sorted. Properly."**
+- Hero line: **"Pests sorted. Properly."** with "Your home, back in your control." (residential).
 - Headings are short, sentence case, and phrased as benefits ("Protect your biggest investment", "Not sure which service you need?").
 - Kickers are 2–4 words ("What we do", "Why Farrmill", "Good to know", "Kind words").
-- Button labels start with a verb: "Book an inspection", "Call 0411 240 281", "Check your area".
+- Button labels start with a verb: "Book a visit", "Call 0411 240 281". Do not use "Book now", "Get a free quote" or "Book an inspection" (they attract price-shoppers).
 
-**Positioning words to use:** locally owned, independent, Gosnells-based, serving Perth's south-east since 1993, fully licensed, thermal camera and moisture meters on every termite inspection.
+**Positioning words to use:** locally owned, independent, Gosnells-based, a written report you can keep, and we stand behind every job.
+
+**Do not use as proof or selling points:** licences ("fully licensed"), accreditation, years in the industry, "since 1993" (heritage line in About and the footer only), client counts, "best pest controller". Say "a visual termite inspection" only: no thermal camera, moisture meter or "advanced detection" wording. No timing promises ("same-day", "within the week", "fastest").
 
 **Never say:**
 - "Family-run" or "family business". Garry Millar founded the business in 1993 and Jeremy Vavra bought it in 2019. They are not related.
 - Anything implying a franchise or a call centre.
 - Bird or bee *proofing* services, which aren't offered.
-- Bare "strata". Write **"commercial strata"**. Residential units are treated unit by unit, and whole-complex coordination is never offered.
+- Strata or restaurants as commercial site types. Unit and apartment owners use general pest control. Commercial site types are listed in the Commercial BrandScript.
 - Invented procedural details. Check any claim about how jobs are done with Jeremy first.
 
 ### Fixed business details
@@ -325,9 +329,9 @@ Use these exactly as written.
 |---|---|
 | Phone | **0411 240 281**, linked as `tel:+61411240281` |
 | Email | info@farrmill.com.au |
-| Licence | REG 1229 |
+| Licence | REG 1229 (footer only) |
 | ABN | 78 233 135 833 |
-| Hours | Mon–Fri 8am–4pm, Sat 8am–1pm, after-hours by appointment |
+| Hours | Mon–Fri 8am–4pm, Saturday mornings: by appointment (also use this wording in the footer, structured data and the Google profile) |
 | Base | Gosnells, Perth WA |
 
 ---
