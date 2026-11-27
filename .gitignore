@@ -15,3 +15,6 @@ node_modules/
 
 # Wrangler local dev cache
 .wrangler/
+
+# macOS/iCloud duplicate copies
+* 2.*
