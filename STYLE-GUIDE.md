@@ -278,6 +278,7 @@ A standard CTA pair is a primary **Book** button next to a ghost **Call** button
 
 - Use real or realistic photography of Farrmill's own work, ute and technicians. Warm, golden, natural light is preferred. Never show a tool or device Farrmill does not use (the green-laser handheld photo was retired for this reason).
 - Current images in `assets/img/` are `ute-hero-golden`, `ute-about-daylight`, `termite-soil`, `general-pest-interior` and `commercial-exterior`. (`why-farrmill-tech.webp` and `.jpg` are retired: no page uses them and both are listed in `.assetsignore`, so they are not published. Sections that used it are now text-only.)
+- Real job photos (Nov 2026) are `job-*.jpg` in `assets/img/`: 1280×1024, 5:4, progressive JPEG q82, with a light grade (auto-contrast, gentle gamma, 88% colour, a faint dark-green shadow tint). Put them in `.media-frame.is-photo` or a `.photo-card` inside a `.photo-grid`. No faces, people, hands, owner's shadow, house numbers, street signs, number plates or client paperwork. `job-termite-monitor.jpg` (fingertip at the top edge) and `job-subfloor-bearers.jpg` (a person's shadow) are excluded in `.assetsignore`; use `job-termite-station.jpg` instead of the first.
 - Provide **WebP** with a JPG fallback where possible.
 - Photos sit in a `.media-frame` (26px radius, 5:4 ratio, `object-fit: cover`).
 - Text over a photo always needs a dark scrim, which keeps it readable.
@@ -350,6 +351,6 @@ Use these exactly as written.
 - **Internal links and canonicals are extensionless** (`/services`, not `services.html`). Cloudflare serves clean URLs, and `_redirects` handles the legacy `.html` and old Webflow paths.
 - Suburb pages follow the pattern `pest-control-<suburb>.html`. Each needs distinct local content, not a copy of another suburb's page.
 - `for-businesses.html` (`/for-businesses`) is the commercial page. Commercial buttons say "Book a site visit" and link to `/contact?type=commercial#book`.
-- The stylesheet and `main.js` are currently at `?v=23` (stylesheet) and `?v=22` (`main.js`).
+- The stylesheet and `main.js` are currently at `?v=24` (stylesheet) and `?v=22` (`main.js`).
 - Avoid inline `style=""` in new markup. Add a class or a token instead.
 - Any new component must be built from tokens so it works on both light backgrounds and `.band-dark`.
