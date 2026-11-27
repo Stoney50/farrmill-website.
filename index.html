@@ -46,7 +46,9 @@
   <link rel="preconnect" href="https://www.google-analytics.com" />
   <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/styles.css?v=24" />
+  <link rel="preload" as="image" type="image/webp" href="assets/img/ute-hero-golden-800.webp" media="(max-width: 760px)" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/webp" href="assets/img/ute-hero-golden-1440.webp" media="(min-width: 761px)" fetchpriority="high" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=25" />
 
   <script type="application/ld+json">
   {
@@ -278,7 +280,7 @@
           </div>
           <div class="split-media" data-reveal="right">
             <div class="media-frame is-photo">
-              <img class="media-illustration" src="assets/img/job-termite-ceiling.jpg" alt="Ceiling lining damaged by termites, found during an inspection of a Perth home" loading="lazy" />
+              <picture><source type="image/webp" srcset="assets/img/job-termite-ceiling-640.webp 640w, assets/img/job-termite-ceiling-960.webp 960w" sizes="(max-width: 920px) calc(100vw - 36px), 600px" /><img class="media-illustration" src="assets/img/job-termite-ceiling.jpg" alt="Ceiling lining damaged by termites, found during an inspection of a Perth home" width="1280" height="1024" loading="lazy" /></picture>
             </div>
           </div>
         </div>
@@ -290,8 +292,8 @@
       <div class="container container--wide">
         <div class="split split--reverse split--media-last">
           <div class="split-media" data-reveal="right">
-            <div class="media-frame">
-              <img class="media-illustration" src="assets/img/commercial-exterior.jpg" alt="A modern commercial building exterior in a Perth setting" loading="lazy" />
+            <div class="media-frame is-photo">
+              <picture><source type="image/webp" srcset="assets/img/job-bakery-racks-640.webp 640w, assets/img/job-bakery-racks-960.webp 960w" sizes="(max-width: 920px) calc(100vw - 36px), 600px" /><img class="media-illustration" src="assets/img/job-bakery-racks.jpg" alt="Trays and racking at the back of a commercial food business" width="1280" height="1024" loading="lazy" /></picture>
             </div>
           </div>
           <div class="split-copy" data-reveal="left">
