@@ -351,7 +351,7 @@ Use these exactly as written.
 - **Internal links and canonicals are extensionless** (`/services`, not `services.html`). Cloudflare serves clean URLs, and `_redirects` handles the legacy `.html` and old Webflow paths.
 - Suburb pages follow the pattern `pest-control-<suburb>.html`. Each needs distinct local content, not a copy of another suburb's page.
 - `for-businesses.html` (`/for-businesses`) is the commercial page. Commercial buttons say "Book a site visit" and link to `/contact?type=commercial#book`.
-- The stylesheet and `main.js` are currently at `?v=25` (stylesheet) and `?v=22` (`main.js`).
+- The stylesheet and `main.js` are currently at `?v=26` (stylesheet) and `?v=22` (`main.js`).
 - Fast-loading photos: every site photo is served as WebP through `<picture>` (640 and 960 wide, quality 66, made with `cwebp`), with the JPEG kept as the fallback `<img>`. When adding a photo, make `name-640.webp` and `name-960.webp` too. The home hero uses `ute-hero-golden-1440.webp` (800 wide on phones), preloaded in the `index.html` head.
 - Avoid inline `style=""` in new markup. Add a class or a token instead.
 - Any new component must be built from tokens so it works on both light backgrounds and `.band-dark`.
